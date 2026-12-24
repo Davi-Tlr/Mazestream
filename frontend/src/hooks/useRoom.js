@@ -3,8 +3,8 @@ import { Room, RoomEvent, ScreenSharePresets, VideoPresets } from "livekit-clien
 
 const CONNECT_TIMEOUT_MS = 20000;
 
-// Mantem a sala LiveKit com contadores granulares para que eventos isolados nao
-// not force every collector to rebuild.
+// Mantém a sala LiveKit com contadores granulares, para que um evento isolado
+// não force a reconstrução de todos os coletores.
 export function useRoom() {
   const roomRef = useRef(null);
   const connectPromiseRef = useRef(null);

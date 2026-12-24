@@ -4,9 +4,7 @@
 
 Use uma `main` integrável, branches curtas de trabalho (`feat/...`, `fix/...`, `chore/...`) e tags para versões. Local e self-hosted são artefatos do mesmo commit, não branches permanentes. Assim uma correção de transmissão não precisa ser aplicada duas vezes.
 
-Mantenha a snapshot como referência até conferir o histórico e o conteúdo integrado. Não exclua a branch do colaborador apenas por esta reorganização: primeiro confirme que os commits relevantes estão preservados. Esta mudança não cria, apaga ou renomeia branches.
-
-## O que foi preparado
+## Etapas
 
 | Etapa | Onde roda | O que faz |
 | --- | --- | --- |
@@ -31,7 +29,7 @@ O [checklist de release](RELEASE-CHECKLIST.md) separa os checks automáticos da 
 
 ## Começar a usar
 
-1. Revise as alterações locais e faça seus próprios commits. Nenhum comando desta preparação publica alterações no GitHub.
+1. Revise as alterações locais e faça seus próprios commits.
 2. Envie uma branch de trabalho. Os workflows passam a existir no GitHub somente depois desse push; a execução depende de Actions estar habilitado e das políticas do repositório.
 3. Abra um PR e acompanhe a aba Actions. Para acionar manualmente pela interface, o workflow precisa estar presente na branch padrão.
 4. Depois da primeira execução, configure uma regra para `main` exigindo os checks `verify (ubuntu-latest)` e `verify (windows-latest)`. Revise os nomes apresentados na interface antes de salvar a regra.

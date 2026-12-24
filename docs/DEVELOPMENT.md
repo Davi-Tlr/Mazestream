@@ -14,7 +14,7 @@ docs/                             documentação operacional
 .github/workflows/                CI e preparação de artefatos
 ```
 
-As pastas existentes foram mantidas para reduzir movimentação de código. O backend de token/sala continua junto do frontend e ambos usam uma única imagem. O relay é um processo independente, sem dependências npm de runtime. Os perfis local e self-hosted não são forks: recebem as mesmas correções.
+O backend de token/sala continua junto do frontend e ambos usam uma única imagem. O relay é um processo independente, sem dependências npm de runtime. Os perfis local e self-hosted não são forks: recebem as mesmas correções.
 
 Um único `npm ci` na raiz instala os workspaces. Não crie lockfiles nas subpastas. Para adicionar uma dependência ao aplicativo, use `npm install <pacote> --workspace=@mazestream/web` e revise a alteração no lockfile.
 
