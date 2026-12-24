@@ -66,7 +66,7 @@ Se o relay também mudou, faça a atualização dele separadamente com o perfil 
 
 Após atualizar, confira `/build-info.json`, a entrada na sala e a recepção de áudio/vídeo em outro dispositivo. Recarregue o navegador se ainda estiver com assets antigos. O SHA publicado e o perfil precisam corresponder ao pacote escolhido.
 
-Nesta atualização, todos os participantes devem recarregar a página e entrar novamente na sala: o histórico do quadro usa um protocolo novo com resposta direcionada e identificação da solicitação. A recuperação de histórico entre clientes antigos e novos não é garantida. Programe a atualização com a sala vazia; não há migração ou armazenamento durável do quadro.
+Ao atualizar de uma versão com o protocolo antigo do quadro, todos os participantes devem recarregar a página e entrar novamente na sala: o protocolo atual do histórico usa resposta direcionada e identificação da solicitação. A recuperação de histórico entre clientes antigos e novos não é garantida. Programe a atualização com a sala vazia; não há migração ou armazenamento durável do quadro.
 
 ## Arquivos temporários e limites
 

@@ -18,7 +18,7 @@ Confira a versão atual com `npm run check:versions`. Ao preparar uma nova entre
 - Cursor compartilhado sem a cruz ou duplicata do mouse local. A saída da área, perda de foco, troca de ferramenta e desmontagem enviam uma remoção confiável. Sequências impedem que um pacote antigo ressuscite ou apague o cursor após reentrada; a expiração de 1,4 segundo permanece como proteção. Movimentos são coalescidos a até 25 Hz durante a mesma passagem, com uma única posição pendente sob pressão; somente a camada dos cursores renderiza as posições recebidas, com interpolação curta.
 - Preferência local para ocultar pings e cursores sem desativar desenhos e reações. Identidade e geometria vêm da sessão e da área real do vídeo, não das barras pretas.
 
-Não fazem parte desta rodada: redesign, novo catálogo de emojis, migração das chaves antigas de preferências, reestruturação completa de App/RoomView, otimização ampla do bundle ou alterações de TURN/TLS no modo Caddy. Esses itens permanecem no backlog.
+Fora do escopo da 1.0.0: redesign, novo catálogo de emojis, migração das chaves antigas de preferências, reestruturação completa de App/RoomView, otimização ampla do bundle ou alterações de TURN/TLS no modo Caddy. Esses itens permanecem no backlog.
 
 ## Pendência: clipes habilitados por muito tempo
 
@@ -70,7 +70,7 @@ As caixas ficam em aberto até serem realmente verificadas. Testes simulados de 
 
 Após a aprovação, revise o diff, faça o commit e gere os pacotes novamente. `release.json` e `/build-info.json` devem identificar o SHA final e `dirty: false`; não publique um pacote identificado apenas pelo commit anterior às correções.
 
-Só então integre a versão aprovada à `main`, execute o pipeline no commit final e escolha a tag. Todos os clientes devem recarregar a página após a atualização do protocolo do quadro. Consulte [implantação e rollback](DEPLOYMENT.md) e [CI/CD](CI-CD.md). Não há commit, push, tag, publicação ou deploy automático neste procedimento local.
+Só então integre a versão aprovada à `main`, execute o pipeline no commit final e escolha a tag. Todos os clientes devem recarregar a página após a atualização do protocolo do quadro. Consulte [implantação e rollback](DEPLOYMENT.md) e [CI/CD](CI-CD.md).
 
 ## Referências
 

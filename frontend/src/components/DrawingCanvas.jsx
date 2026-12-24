@@ -67,8 +67,8 @@ const DrawingAction = memo(function DrawingAction({ action, width, height }) {
       radiusX={Math.abs(x2 - x1) / 2} radiusY={Math.abs(y2 - y1) / 2} />;
   }
 
-  // Eraser follows the selected brush size with only a small usability
-  // cushion; the previous 2.2x multiplier made short strokes erase too much.
+  // A borracha é só um pouco maior que o pincel escolhido, para que traços
+  // curtos não apaguem mais do que o esperado.
   return <Line {...common} points={points} tension={tool === "eraser" ? 0.18 : 0.35}
     stroke={tool === "eraser" ? "#000000" : stroke}
     strokeWidth={tool === "eraser" ? Math.max(6, baseWidth * 1.35) : strokeWidth} />;

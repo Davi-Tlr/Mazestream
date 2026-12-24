@@ -191,7 +191,7 @@ O repositório contém dois workspaces npm, com instalação e lockfile únicos:
 - **`@mazestream/discord-relay`**: integração opcional com o Discord, executada separadamente.
 
 ```text
-livekit-selfhost/
+Mazestream/
 ├── frontend/           Interface, API e ferramentas de mídia
 ├── discord-relay/      Eventos e monitoramento de banda
 ├── deploy/             Configuração do ambiente local
@@ -221,8 +221,8 @@ Essa divisão mantém as ferramentas de interação e gravação no cliente. Ain
 Clone o repositório e instale as dependências na raiz:
 
 ```bash
-git clone https://github.com/Davi-Tlr/livekit-selfhost.git
-cd livekit-selfhost
+git clone https://github.com/Davi-Tlr/Mazestream.git
+cd Mazestream
 npm ci
 ```
 

@@ -1,5 +1,5 @@
-/* Additive styles for the reconciled interaction layer. The main stylesheet
-   remains the visual source of truth; these rules reuse its theme variables. */
+/* Camada de interações: cursores, pings, desenhos, reações e controles de sala.
+   As cores e sombras vêm das variáveis de tema definidas em styles.css. */
 
 .room { position: relative; }
 .content { position: relative; }
